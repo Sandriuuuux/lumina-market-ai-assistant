@@ -1,0 +1,28 @@
+# Entorno virtual
+.venv/
+
+# Variables privadas
+.env
+
+# Base vectorial generada
+chroma_db/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Streamlit
+.streamlit/
+
+# Sistemas operativos
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+.env
+.venv/
+chroma_db/
+__pycache__/
