@@ -6,3 +6,4 @@ langchain-text-splitters
 langchain-cohere
 langchain-chroma
 chromadb
+cohere
