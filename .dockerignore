@@ -1,0 +1,41 @@
+# Git
+.git
+.gitignore
+
+# Variables privadas
+.env
+.env.*
+
+# Se permite únicamente el ejemplo
+!.env.example
+
+# Entorno virtual
+.venv
+venv
+
+# Base vectorial local
+chroma_db
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Editores
+.vscode
+.idea
+
+# Archivos editables que no necesita el contenedor
+data/*.docx
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Pruebas y caché
+.pytest_cache
+.coverage
+
+# Registros
+*.log

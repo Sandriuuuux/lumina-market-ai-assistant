@@ -68,8 +68,16 @@ def create_vector_database() -> None:
 
     # Es necesario reconstruir la base para evitar documentos
     # duplicados o vectores creados con otro proveedor.
-    if DATABASE_DIRECTORY.exists():
-        shutil.rmtree(DATABASE_DIRECTORY)
+    DATABASE_DIRECTORY.mkdir(
+        parents=True,
+        exist_ok=True,
+    )
+
+    for item in DATABASE_DIRECTORY.iterdir():
+        if item.is_dir():
+            shutil.rmtree(item)
+        else:
+            item.unlink()
 
     print("4. Creando base vectorial Chroma...")
 

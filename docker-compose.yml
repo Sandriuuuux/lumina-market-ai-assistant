@@ -1,0 +1,25 @@
+services:
+  lumi:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: lumina-market-assistant
+
+    env_file:
+      - .env
+
+    environment:
+      PORT: 8501
+      REBUILD_INDEX: "false"
+
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - lumina_chroma_data:/app/chroma_db
+
+    restart: unless-stopped
+
+volumes:
+  lumina_chroma_data:
